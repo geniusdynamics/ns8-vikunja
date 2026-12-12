@@ -18,7 +18,7 @@ reponame="vikunja"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/vikunja/vikunja
-vikunja_version=1.1.0
+vikunja_version=2.8.0
 # Create a new empty container image
 container=$(buildah from scratch)
 
